@@ -42,11 +42,12 @@
   
 
   </p> -->
+  <!---
   <P>  
   <img src="https://github-readme-stats.vercel.app/api?username=Xavier4t" > 
     
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xavier4t" >
-  </p> 
+  </p> -->
   
   ![Views](https://komarev.com/ghpvc/?username=your-github-Xavier4t&color=lightgrey&style=flat-square)
  </div>
